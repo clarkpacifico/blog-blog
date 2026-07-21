@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 
 const recipes = [
   {
@@ -8,6 +9,7 @@ const recipes = [
     ingredients: ['Spinach', 'Tomato', 'Cucumber', 'Olive oil'],
     description: 'A refreshing salad that balances crunch, color, and everyday nutrition.',
     image: 'https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=900&q=80',
+    slug: 'garden-salad',
   },
   {
     title: 'Vegetable Stir Fry',
@@ -16,6 +18,7 @@ const recipes = [
     ingredients: ['Broccoli', 'Bell pepper', 'Carrot', 'Garlic'],
     description: 'Quick, vibrant, and full of texture for a weeknight dinner.',
     image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80',
+    slug: 'vegetable-stir-fry',
   },
   {
     title: 'Green Smoothie',
@@ -24,6 +27,7 @@ const recipes = [
     ingredients: ['Spinach', 'Banana', 'Apple', 'Yogurt'],
     description: 'A low-effort breakfast that blends wellness and convenience.',
     image: 'https://images.unsplash.com/photo-1505576633757-0ac1084af824?auto=format&fit=crop&w=900&q=80',
+    slug: 'green-smoothie',
   },
 ];
 
@@ -60,6 +64,9 @@ function Recipes() {
                     <span key={ingredient}>{ingredient}</span>
                   ))}
                 </div>
+                <Link to={`/recipe/${recipe.slug}`} className="btn btn-primary" style={{ display: 'inline-block', marginTop: '1rem' }}>
+                  View Recipe
+                </Link>
               </div>
             </motion.article>
           ))}

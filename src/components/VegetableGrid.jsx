@@ -47,7 +47,7 @@ const vegetables = [
     description: 'A versatile green that brings texture, flavor, and nutrient density.',
     nutrition: 'Vitamin K • Fiber',
     benefit: 'Bone support',
-    image: 'https://images.unsplash.com/photo-1522184216316-3c25379f9760?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1543353071-8735a1984d30?auto=format&fit=crop&w=900&q=80',
     detailUrl: 'https://www.healthline.com/nutrition/kale',
   },
 ];
