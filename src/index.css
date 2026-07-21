@@ -27,6 +27,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
@@ -68,6 +69,7 @@ textarea {
 
 section {
   padding: 5rem 1.25rem;
+  scroll-margin-top: 95px;
 }
 
 .container {
@@ -174,8 +176,25 @@ body.dark-theme .navbar {
   color: var(--muted);
 }
 
-.nav-links a:hover {
+.nav-link {
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-link.active,
+.nav-link:hover {
   color: var(--primary);
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: var(--primary);
+  border-radius: 999px;
 }
 
 .nav-actions {
@@ -265,6 +284,10 @@ body.dark-theme .navbar {
   border-radius: 999px;
   background: rgba(255,255,255,0.16);
   backdrop-filter: blur(8px);
+}
+
+.menu-toggle {
+  display: none;
 }
 
 .hero-illustration {
@@ -472,6 +495,12 @@ body.dark-theme .navbar {
   margin-top: 0.8rem;
 }
 
+.form-status {
+  margin-top: 0.7rem;
+  color: var(--primary);
+  font-size: 0.95rem;
+}
+
 .newsletter input {
   flex: 1;
   min-width: 180px;
@@ -526,7 +555,7 @@ body.dark-theme .navbar {
     display: none;
   }
   .nav-links.open { display: flex; }
-  .nav-actions .menu-toggle { display: grid; }
+  .menu-toggle { display: grid; }
   .hero-section { min-height: auto; padding: 5rem 0; }
   .hero-actions { flex-direction: column; align-items: flex-start; }
   .stats-grid { grid-template-columns: 1fr; }

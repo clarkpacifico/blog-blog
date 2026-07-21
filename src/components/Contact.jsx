@@ -1,6 +1,22 @@
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 
 function Contact() {
+  const [formData, setFormData] = useState({ name: '', email: '', message: '' });
+  const [status, setStatus] = useState('');
+
+  const handleChange = (event) => {
+    const { name, value } = event.target;
+    setFormData((current) => ({ ...current, [name]: value }));
+  };
+
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    const name = formData.name.trim() || 'friend';
+    setStatus(`Thanks, ${name}! Your message is ready to send. We’ll be in touch soon.`);
+    setFormData({ name: '', email: '', message: '' });
+  };
+
   return (
     <section id="contact">
       <div className="container contact-grid">
@@ -25,20 +41,22 @@ function Contact() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           className="card contact-form"
+          onSubmit={handleSubmit}
         >
           <label>
             Name
-            <input type="text" placeholder="Your name" />
+            <input type="text" name="name" value={formData.name} onChange={handleChange} placeholder="Your name" required />
           </label>
           <label>
             Email
-            <input type="email" placeholder="Your email" />
+            <input type="email" name="email" value={formData.email} onChange={handleChange} placeholder="Your email" required />
           </label>
           <label>
             Message
-            <textarea rows="5" placeholder="Tell us your health journey..." />
+            <textarea rows="5" name="message" value={formData.message} onChange={handleChange} placeholder="Tell us your health journey..." required />
           </label>
           <button className="btn btn-primary" type="submit">Send Message</button>
+          {status ? <p className="form-status">{status}</p> : null}
         </motion.form>
       </div>
     </section>

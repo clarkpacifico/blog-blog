@@ -1,6 +1,21 @@
+import { useState } from 'react';
 import { FiInstagram, FiFacebook, FiTwitter, FiYoutube } from 'react-icons/fi';
 
 function Footer() {
+  const [email, setEmail] = useState('');
+  const [newsletterStatus, setNewsletterStatus] = useState('');
+
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    if (!email.trim()) {
+      setNewsletterStatus('Please enter an email address.');
+      return;
+    }
+
+    setNewsletterStatus(`Thanks! ${email} has been added to our weekly veggie list.`);
+    setEmail('');
+  };
+
   return (
     <footer className="footer">
       <div className="container footer-grid">
@@ -20,19 +35,20 @@ function Footer() {
         <div>
           <h4>Social</h4>
           <div className="social-links">
-            <a href="#"><FiInstagram /></a>
-            <a href="#"><FiFacebook /></a>
-            <a href="#"><FiTwitter /></a>
-            <a href="#"><FiYoutube /></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><FiInstagram /></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer"><FiFacebook /></a>
+            <a href="https://twitter.com/" target="_blank" rel="noreferrer"><FiTwitter /></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noreferrer"><FiYoutube /></a>
           </div>
         </div>
         <div>
           <h4>Newsletter</h4>
           <p>Get weekly veggie inspiration.</p>
-          <div className="newsletter">
-            <input type="email" placeholder="Email address" />
-            <button className="btn btn-primary">Join</button>
-          </div>
+          <form className="newsletter" onSubmit={handleSubmit}>
+            <input type="email" value={email} onChange={(event) => setEmail(event.target.value)} placeholder="Email address" />
+            <button className="btn btn-primary" type="submit">Join</button>
+          </form>
+          {newsletterStatus ? <p className="form-status">{newsletterStatus}</p> : null}
         </div>
       </div>
       <div className="container footer-bottom">
