@@ -14,7 +14,7 @@ function VegetableCard({ item }) {
           <span>{item.nutrition}</span>
           <span>{item.benefit}</span>
         </div>
-        <a href="#contact" className="text-link">Read More</a>
+        <a href={item.detailUrl} target="_blank" rel="noreferrer" className="text-link">Read More</a>
       </div>
     </motion.article>
   );

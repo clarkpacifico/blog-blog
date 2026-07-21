@@ -35,10 +35,10 @@ function Footer() {
         <div>
           <h4>Social</h4>
           <div className="social-links">
-            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><FiInstagram /></a>
-            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer"><FiFacebook /></a>
-            <a href="https://twitter.com/" target="_blank" rel="noreferrer"><FiTwitter /></a>
-            <a href="https://www.youtube.com/" target="_blank" rel="noreferrer"><FiYoutube /></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><FiInstagram /></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook"><FiFacebook /></a>
+            <a href="https://twitter.com/" target="_blank" rel="noreferrer" aria-label="Twitter"><FiTwitter /></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noreferrer" aria-label="YouTube"><FiYoutube /></a>
           </div>
         </div>
         <div>

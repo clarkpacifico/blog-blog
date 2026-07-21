@@ -8,6 +8,7 @@ const vegetables = [
     nutrition: 'Vitamin C • Fiber',
     benefit: 'Immune support',
     image: 'https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=900&q=80',
+    detailUrl: 'https://www.healthline.com/nutrition/broccoli',
   },
   {
     name: 'Spinach',
@@ -15,6 +16,7 @@ const vegetables = [
     nutrition: 'Iron • Folate',
     benefit: 'Energy support',
     image: 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=900&q=80',
+    detailUrl: 'https://www.healthline.com/nutrition/spinach',
   },
   {
     name: 'Carrots',
@@ -22,6 +24,7 @@ const vegetables = [
     nutrition: 'Vitamin A • Beta-carotene',
     benefit: 'Eye health',
     image: 'https://images.unsplash.com/photo-1447175008436-1709fb8ed7f6?auto=format&fit=crop&w=900&q=80',
+    detailUrl: 'https://www.healthline.com/nutrition/carrots',
   },
   {
     name: 'Tomatoes',
@@ -29,6 +32,7 @@ const vegetables = [
     nutrition: 'Vitamin C • Lycopene',
     benefit: 'Heart health',
     image: 'https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=900&q=80',
+    detailUrl: 'https://www.healthline.com/nutrition/tomatoes',
   },
   {
     name: 'Bell Pepper',
@@ -36,6 +40,7 @@ const vegetables = [
     nutrition: 'Vitamin C • Capsaicin',
     benefit: 'Skin glow',
     image: 'https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=900&q=80',
+    detailUrl: 'https://www.healthline.com/nutrition/bell-peppers',
   },
   {
     name: 'Kale',
@@ -43,6 +48,7 @@ const vegetables = [
     nutrition: 'Vitamin K • Fiber',
     benefit: 'Bone support',
     image: 'https://images.unsplash.com/photo-1522184216316-3c25379f9760?auto=format&fit=crop&w=900&q=80',
+    detailUrl: 'https://www.healthline.com/nutrition/kale',
   },
 ];
 
