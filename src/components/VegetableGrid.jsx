@@ -23,7 +23,7 @@ const vegetables = [
     description: 'Sweet and colorful, known for beta-carotene and vibrant health.',
     nutrition: 'Vitamin A • Beta-carotene',
     benefit: 'Eye health',
-    image: 'https://images.unsplash.com/photo-1447175008436-1709fb8ed7f6?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=900&q=80',
     detailUrl: 'https://www.healthline.com/nutrition/carrots',
   },
   {
@@ -47,7 +47,7 @@ const vegetables = [
     description: 'A versatile green that brings texture, flavor, and nutrient density.',
     nutrition: 'Vitamin K • Fiber',
     benefit: 'Bone support',
-    image: 'https://images.unsplash.com/photo-1543353071-8735a1984d30?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=900&q=80',
     detailUrl: 'https://www.healthline.com/nutrition/kale',
   },
 ];
